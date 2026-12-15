@@ -151,7 +151,9 @@ export default function Footer() {
           <p className="text-white/45 text-xs tracking-wide text-center sm:text-left">
             © {new Date().getFullYear()} STAMINA Centro de Entrenamiento · Santa Cruz de Tenerife
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-2">
+            <a href="/terminos.html" className="text-white/70 text-xs hover:text-white transition-colors">Términos y condiciones</a>
+            <span className="text-white/25">·</span>
             <a href="/aviso-legal.html" className="text-white/40 text-xs hover:text-white/70 transition-colors">
               Aviso legal
             </a>
