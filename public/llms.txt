@@ -10,11 +10,11 @@
 - STAMINA CLUB — salidas mensuales en grupo
 
 ## Tarifas 2027 para nuevas altas por cuatro semanas
-- STAMINA Base (1 día por semana): 85 €
-- STAMINA (2 días por semana): 139 €
-- STAMINA+ (2 días de entrenamiento personal y 1 de funcional por semana): 179 €
-- Funcional (2 días por semana): 89 €
-- Funcional+ (3 días por semana): 109 €
+- STAMINA Base (4 créditos): 85 €
+- STAMINA (8 créditos): 139 €
+- STAMINA+ (12 créditos, 8 de entrenamiento personal y 4 de funcional): 179 €
+- Funcional (8 créditos): 89 €
+- Funcional+ (12 créditos): 109 €
 
 ## Fundador
 Nacho Fernández — Licenciado en Animación Deportiva y Social, Máster en Metodología de la Enseñanza

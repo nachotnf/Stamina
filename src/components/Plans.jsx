@@ -2,27 +2,27 @@ const plans = [
   {
     name: 'STAMINA BASE',
     price: '85',
-    days: '1 día / semana',
+    credits: '4 créditos',
   },
   {
     name: 'STAMINA',
     price: '139',
-    days: '2 días / semana',
+    credits: '8 créditos',
   },
   {
     name: 'STAMINA+',
     price: '179',
-    days: '2 días de entrenamiento personal + 1 de funcional por semana',
+    credits: '12 créditos (8 de entrenamiento personal + 4 de funcional)',
   },
   {
     name: 'Funcional',
     price: '89',
-    days: '2 días / semana',
+    credits: '8 créditos',
   },
   {
     name: 'Funcional+',
     price: '109',
-    days: '3 días / semana',
+    credits: '12 créditos',
   },
 ]
 
@@ -32,7 +32,7 @@ export default function Plans() {
       <div className="max-w-5xl mx-auto px-5 md:grid md:grid-cols-[1fr_2fr] gap-10">
         <div>
           <h2 className="font-display text-4xl uppercase tracking-wide">Tarifas <span className="text-gold">2027</span></h2>
-          <p className="mt-2 text-sm text-white/70">Nuevas altas · Precio por 4 semanas</p>
+          <p className="mt-2 text-sm text-white/70">Nuevas altas · Créditos y precio por 4 semanas</p>
           <p className="mt-2 mb-5 text-sm text-white/70">Elige un plan para consultar plazas por WhatsApp.</p>
         </div>
         <div className="divide-y divide-white/10">
@@ -41,7 +41,7 @@ export default function Plans() {
               className="flex items-center justify-between gap-4 py-3 hover:text-gold">
               <span className="flex flex-col lg:grid lg:grid-cols-[140px_1fr] lg:items-center">
                 <strong>{plan.name}</strong>
-                <span className="text-sm text-white/70">{plan.days}</span>
+                <span className="text-sm text-white/70">{plan.credits}</span>
               </span>
               <span className="whitespace-nowrap text-xl font-semibold tabular-nums">{plan.price} € <span className="text-gold" aria-hidden="true">↗</span></span>
             </a>
