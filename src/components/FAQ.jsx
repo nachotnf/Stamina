@@ -20,8 +20,8 @@ const faqs = [
     a: 'STAMINA Centro de Entrenamiento está en la Rambla de Santa Cruz, 34 — Santa Cruz de Tenerife. Acceso fácil y aparcamiento cercano.',
   },
   {
-    q: '¿Cuándo abre STAMINA?',
-    a: 'STAMINA abre el 19 de junio de 2026. Las personas que reserven plaza antes de esa fecha tendrán prioridad en la elección de horario y condiciones especiales de pretemporada. ¡Plazas limitadas!',
+    q: '¿Qué periodo cubren las tarifas de 2027?',
+    a: 'Los precios publicados son para nuevas altas y cubren cuatro semanas de entrenamiento.',
   },
   {
     q: '¿Cómo reservo mi plaza?',

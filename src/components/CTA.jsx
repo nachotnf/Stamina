@@ -5,7 +5,7 @@ import { MessageCircle, Send, CheckCircle } from 'lucide-react'
 // Pega aquí la URL de tu Google Apps Script una vez publicado
 const SHEETS_URL = import.meta.env.VITE_SHEETS_URL || ''
 
-const plans = ['STAMINA BASE', 'STAMINA', 'STAMINA+', 'STAMINA PRO', 'Aún no lo sé']
+const plans = ['STAMINA BASE', 'STAMINA', 'STAMINA+', 'Funcional', 'Funcional+', 'Aún no lo sé']
 const goals = [
   'Ganar fuerza y músculo',
   'Perder grasa y definirme',
@@ -66,7 +66,7 @@ export default function CTA() {
           <div className="inline-flex items-center gap-3 border border-gold/30 bg-gold/5 px-6 py-3 mb-8">
             <span className="w-2 h-2 rounded-full bg-gold animate-pulse flex-shrink-0" />
             <span className="text-gold text-sm tracking-wider">
-              Plazas limitadas antes de la apertura
+              Plazas limitadas
             </span>
           </div>
           <h2 className="section-title">
@@ -105,7 +105,7 @@ export default function CTA() {
                 {[
                   'Te respondemos en menos de 1 hora',
                   'Te explicamos todos los detalles sin compromiso',
-                  'Reservas tu plaza con prioridad de apertura',
+                  'Eliges un horario entre las plazas disponibles',
                   'Empiezas desde el primer día con el grupo',
                 ].map((step, i) => (
                   <li key={step} className="flex items-start gap-3 text-sm text-white/45">

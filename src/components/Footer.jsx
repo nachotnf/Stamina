@@ -139,7 +139,7 @@ export default function Footer() {
             {/* Pre-opening badge */}
             <div className="mt-6 border border-gold/20 bg-gold/5 px-4 py-3 flex items-center gap-2 rounded-full">
               <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse" />
-              <span className="text-gold/80 text-xs tracking-wider">Inauguración 19 de junio · Plazas limitadas</span>
+              <span className="text-gold/80 text-xs tracking-wider">Plazas limitadas</span>
             </div>
           </div>
         </div>

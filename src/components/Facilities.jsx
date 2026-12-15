@@ -104,7 +104,7 @@ export default function Facilities() {
               ¿Quieres ver el espacio?
             </h3>
             <p className="text-white/40 text-sm">
-              Antes de la apertura podemos enseñarte el centro en persona o por videollamada.
+              Podemos enseñarte el centro en persona o por videollamada.
               Escríbenos sin compromiso.
             </p>
           </div>

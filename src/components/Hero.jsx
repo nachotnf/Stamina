@@ -19,7 +19,7 @@ export default function Hero() {
         {/* Pre-tag */}
         <div className="inline-flex items-center gap-3 mb-8 animate-fade-in">
           <span className="h-px w-6 bg-gold/50" />
-          <span className="section-tag">Santa Cruz de Tenerife · Inauguración 19 de junio</span>
+          <span className="section-tag">Santa Cruz de Tenerife</span>
           <span className="h-px w-6 bg-gold/50" />
         </div>
 

@@ -5,8 +5,7 @@ const plans = [
   {
     name: 'STAMINA BASE',
     tag: 'Para empezar',
-    price: '65',
-    originalPrice: '90',
+    price: '85',
     days: '1 día / semana',
     featured: false,
     features: [
@@ -20,8 +19,7 @@ const plans = [
   {
     name: 'STAMINA',
     tag: 'Más recomendado',
-    price: '119',
-    originalPrice: '144',
+    price: '139',
     days: '2 días / semana',
     featured: true,
     features: [
@@ -35,32 +33,30 @@ const plans = [
   {
     name: 'STAMINA+',
     tag: 'Más intensidad',
-    price: '159',
-    originalPrice: '184',
-    days: '2 fuerza + 1 funcional',
+    price: '179',
+    days: '2 días de entrenamiento personal + 1 de funcional por semana',
     featured: false,
     features: [
-      '2 días de fuerza estructurada',
-      '1 sesión funcional los viernes',
+      '2 días de entrenamiento personal',
+      '1 sesión funcional',
       'Mayor gasto calórico',
       'Mejora de resistencia',
       'Grupos de máximo 5 personas',
     ],
   },
   {
-    name: 'STAMINA PRO',
-    tag: 'Máximo rendimiento',
-    price: '239',
-    originalPrice: '264',
-    days: '4 fuerza + 1 funcional',
-    featured: false,
-    features: [
-      '4 días de fuerza de alta intensidad',
-      '1 sesión funcional los viernes',
-      'Seguimiento continuo y diario',
-      'Máximo rendimiento',
-      'Plazas muy limitadas',
-    ],
+    name: 'Funcional',
+    tag: 'Dos sesiones',
+    price: '89',
+    days: '2 días / semana',
+    features: ['Entrenamiento funcional', '8 sesiones en cuatro semanas'],
+  },
+  {
+    name: 'Funcional+',
+    tag: 'Tres sesiones',
+    price: '109',
+    days: '3 días / semana',
+    features: ['Entrenamiento funcional', '12 sesiones en cuatro semanas'],
   },
 ]
 
@@ -75,7 +71,7 @@ export default function Plans() {
       <div className="container-max" ref={ref}>
         {/* Header */}
         <div className="text-center mb-16 animate-on-scroll">
-          <span className="section-tag">Tarifas</span>
+          <span className="section-tag">Tarifas 2027</span>
           <div className="gold-divider" />
           <h2 className="section-title">
             Elige tu <span className="gold-gradient-text">plan</span>
@@ -86,16 +82,16 @@ export default function Plans() {
           </p>
           <div className="inline-flex items-center gap-2 mt-6 border border-gold/30 bg-gold/5 px-5 py-2.5 rounded-full">
             <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse flex-shrink-0" />
-            <span className="text-gold text-sm tracking-wider">Precios especiales de apertura · Hasta el 19 de junio</span>
+            <span className="text-gold text-sm tracking-wider">Nuevas altas · Tarifas por cuatro semanas</span>
           </div>
         </div>
 
         {/* Cards grid */}
-        <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
+        <div className="flex flex-wrap justify-center gap-5">
           {plans.map((plan, i) => (
             <div
               key={plan.name}
-              className={`animate-on-scroll relative flex flex-col transition-all duration-400 group rounded-2xl ${
+              className={`animate-on-scroll w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] relative flex flex-col transition-all duration-400 group rounded-2xl ${
                 plan.featured ? 'pt-5' : ''
               }`}
               style={{ transitionDelay: `${i * 0.1}s` }}
@@ -131,14 +127,8 @@ export default function Plans() {
                 >
                   {plan.name}
                 </h3>
-                <p className="text-white/35 text-xs tracking-wide mt-1">{plan.days}</p>
+                <p className="text-white/70 text-xs tracking-wide mt-1">{plan.days}</p>
                 <div className="mt-4">
-                  <div className="flex items-center gap-2 mb-1">
-                    <span className="text-white/35 text-sm line-through">{plan.originalPrice}€</span>
-                    <span className="text-[10px] tracking-wider uppercase bg-gold/15 text-gold border border-gold/30 px-2 py-0.5 rounded-full">
-                      Precio apertura
-                    </span>
-                  </div>
                   <div className="flex items-end gap-1">
                     <span
                       className={`font-display text-5xl leading-none ${
@@ -147,7 +137,7 @@ export default function Plans() {
                     >
                       {plan.price}€
                     </span>
-                    <span className="text-white/35 text-xs mb-1.5">/mes</span>
+                    <span className="text-white/70 text-xs mb-1.5">por 4 semanas</span>
                   </div>
                 </div>
               </div>
@@ -187,7 +177,7 @@ export default function Plans() {
 
         {/* Disclaimer */}
         <p className="text-center text-white/25 text-xs mt-8 tracking-wide">
-          * Precios especiales de pretemporada sujetos a disponibilidad. Plazas limitadas por grupo.
+          Plazas limitadas por grupo.
         </p>
       </div>
     </section>
