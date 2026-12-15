@@ -20,14 +20,14 @@ const credentials = [
   {
     icon: Users,
     title: 'Especialista en grupos reducidos',
-    sub: 'Metodología personalizada · Máx. 5 personas',
+    sub: 'Metodología personalizada · Máx. 4 personas',
   },
 ]
 
 const stats = [
   { value: '2', label: 'Años de experiencia' },
   { value: '+50', label: 'Alumnos formados' },
-  { value: '5', label: 'Personas máx. por grupo' },
+  { value: '4', label: 'Personas máx. por grupo' },
   { value: '100%', label: 'Atención individualizada' },
 ]
 

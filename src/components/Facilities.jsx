@@ -29,7 +29,7 @@ const spaces = [
     emoji: '🔒',
     title: 'Ambiente privado y cuidado',
     description:
-      'Con máximo 5 personas por sesión, el espacio es tuyo. Sin colas, sin esperas, sin ruido. Un entorno donde puedes centrarte en entrenar.',
+      'Con máximo 4 personas por sesión, el espacio es tuyo. Sin colas, sin esperas, sin ruido. Un entorno donde puedes centrarte en entrenar.',
   },
   {
     emoji: '📍',

@@ -6,7 +6,7 @@ const values = [
     icon: Users,
     title: 'Atención individual en cada sesión',
     description:
-      'Con grupos de máximo 5 personas, el entrenador conoce tu nombre, tu historial y tus objetivos. Cada corrección, cada carga y cada ajuste van dirigidos a ti.',
+      'Con grupos de máximo 4 personas, el entrenador conoce tu nombre, tu historial y tus objetivos. Cada corrección, cada carga y cada ajuste van dirigidos a ti.',
   },
   {
     icon: Target,
@@ -88,7 +88,7 @@ export default function ProblemSolution() {
           style={{ transitionDelay: '0.4s' }}
         >
           {[
-            { value: '5', label: 'Personas máx. por grupo' },
+            { value: '4', label: 'Personas máx. por grupo' },
             { value: '100%', label: 'Supervisado por entrenador' },
             { value: '4', label: 'Planes disponibles' },
             { value: '∞', label: 'Progresión posible' },

@@ -49,7 +49,7 @@ export default function Hero() {
           className="text-white/40 text-base sm:text-lg font-light leading-relaxed mb-8 animate-fade-up"
           style={{ animationDelay: '0.3s', opacity: 0 }}
         >
-          Máximo 5 personas. Atención personalizada. Resultados reales.
+          Máximo 4 personas. Atención personalizada. Resultados reales.
         </p>
 
         {/* Location badge */}

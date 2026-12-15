@@ -34,7 +34,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-white/50 text-sm leading-relaxed max-w-xs font-light">
-              Entrenamiento personal en grupos reducidos. Máximo 5 personas.
+              Entrenamiento personal en grupos reducidos. Máximo 4 personas.
               Atención personalizada. Resultados reales.
             </p>
             <div className="flex items-center gap-3 mt-5">

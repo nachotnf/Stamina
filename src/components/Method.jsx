@@ -24,7 +24,7 @@ const pillars = [
     icon: Users,
     title: 'Grupos reducidos',
     description:
-      'Máximo 5 personas por sesión. El ambiente de grupo te motiva y el ratio entrenador-alumno garantiza que nadie se quede atrás.',
+      'Máximo 4 personas por sesión. El ambiente de grupo te motiva y el ratio entrenador-alumno garantiza que nadie se quede atrás.',
   },
   {
     icon: ClipboardCheck,

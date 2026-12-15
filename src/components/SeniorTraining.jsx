@@ -28,7 +28,7 @@ const testimonialPoints = [
   'Sin importar tu nivel de partida',
   'Adaptado a tus condiciones físicas',
   'Ritmo progresivo y seguro',
-  'Grupos de máximo 5 personas',
+  'Grupos de máximo 4 personas',
   'Entrenador presente en cada repetición',
 ]
 

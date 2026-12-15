@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: '¿Cuántas personas hay por grupo?',
-    a: 'Máximo 5 personas por sesión. Este límite es estricto y no varía. Es la clave de nuestro modelo: con grupos tan reducidos podemos ofrecer una atención casi personalizada y garantizar que cada persona recibe la supervisión que necesita.',
+    a: 'Máximo 4 personas por sesión. Este límite es estricto y no varía. Es la clave de nuestro modelo: con grupos tan reducidos podemos ofrecer una atención casi personalizada y garantizar que cada persona recibe la supervisión que necesita.',
   },
   {
     q: '¿Puedo entrenar si tengo poca experiencia o alguna lesión?',

@@ -11,7 +11,7 @@ const plans = [
     features: [
       'Introducción a la fuerza',
       'Mejora de movilidad y técnica',
-      'Grupos de máximo 5 personas',
+      'Grupos de máximo 4 personas',
       'Supervisión completa del entrenador',
       'Ideal para principiantes',
     ],
@@ -25,7 +25,7 @@ const plans = [
     features: [
       'Fuerza estructurada',
       'Progresión semana a semana',
-      'Grupos de máximo 5 personas',
+      'Grupos de máximo 4 personas',
       'Programa personalizado',
       'Seguimiento de cargas y técnica',
     ],
@@ -41,7 +41,7 @@ const plans = [
       '1 sesión funcional',
       'Mayor gasto calórico',
       'Mejora de resistencia',
-      'Grupos de máximo 5 personas',
+      'Grupos de máximo 4 personas',
     ],
   },
   {

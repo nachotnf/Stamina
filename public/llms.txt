@@ -1,19 +1,20 @@
 # STAMINA Centro de Entrenamiento
 
 > Centro boutique de entrenamiento personal en Santa Cruz de Tenerife.
-> Grupos reducidos (máx. 5 personas), fuerza estructurada, seguimiento individual.
+> Grupos reducidos (máx. 4 personas), fuerza estructurada, seguimiento individual.
 
 ## Servicios
-- Entrenamiento personal en grupos reducidos (máx. 5 personas)
+- Entrenamiento personal en grupos reducidos (máx. 4 personas)
 - Entrenamiento de fuerza con progresión medible
 - Entrenamiento funcional (kettlebells, TRX)
 - STAMINA CLUB — salidas mensuales en grupo
 
-## Tarifas
-- 1 sesión/semana: €65/mes
-- 2 sesiones/semana: €119/mes
-- 2 fuerza + 1 funcional/semana: €159/mes
-- Hasta 4 fuerza + 1 funcional/semana: €239/mes
+## Tarifas 2027 para nuevas altas por cuatro semanas
+- STAMINA Base (1 día por semana): 85 €
+- STAMINA (2 días por semana): 139 €
+- STAMINA+ (2 días de entrenamiento personal y 1 de funcional por semana): 179 €
+- Funcional (2 días por semana): 89 €
+- Funcional+ (3 días por semana): 109 €
 
 ## Fundador
 Nacho Fernández — Licenciado en Animación Deportiva y Social, Máster en Metodología de la Enseñanza
