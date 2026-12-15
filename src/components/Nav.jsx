@@ -3,12 +3,8 @@ import { Menu, X, Sun, Moon } from 'lucide-react'
 import { useTheme } from '../hooks/useTheme'
 
 const links = [
-  { href: '#metodo', label: 'Método' },
-  { href: '#entrenador', label: 'Entrenador' },
-  { href: '#valoracion', label: 'Valoración' },
   { href: '#planes', label: 'Planes' },
-  { href: '#stamina-club', label: 'Club' },
-  { href: '#instalaciones', label: 'Instalaciones' },
+  { href: '#metodo', label: 'Método' },
   { href: '#ubicacion', label: 'Ubicación' },
   { href: '#contacto', label: 'Contacto' },
 ]
@@ -33,7 +29,7 @@ export default function Nav() {
                 ? 'bg-white/85 border-black/[0.08]'
                 : 'bg-black/80 border-white/[0.06]'
             }`
-          : 'bg-transparent py-5'
+          : 'bg-dark py-3'
       }`}
     >
       <div className="container-max flex items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -42,7 +38,7 @@ export default function Nav() {
           <img
             src="/logo-icono.png"
             alt="STAMINA"
-            className="w-14 h-14 object-contain"
+            className="w-10 h-10 object-contain"
             style={{ filter: 'invert(1)' }}
           />
           <div className="flex flex-col leading-none">
@@ -56,7 +52,7 @@ export default function Nav() {
         </a>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-7">
+        <nav className="hidden lg:flex items-center gap-7">
           {links.map((l) => (
             <a
               key={l.href}
@@ -84,7 +80,7 @@ export default function Nav() {
         </nav>
 
         {/* Mobile toggle */}
-        <div className="md:hidden flex items-center gap-1">
+        <div className="lg:hidden flex items-center gap-1">
           <button
             onClick={toggle}
             className="w-9 h-9 flex items-center justify-center text-white/50 hover:text-white transition-colors"
@@ -104,7 +100,7 @@ export default function Nav() {
 
       {/* Mobile menu */}
       <div
-        className={`md:hidden overflow-hidden transition-all duration-400 ${
+        className={`lg:hidden overflow-hidden transition-all duration-400 ${
           open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         } backdrop-blur-2xl border-b ${
           theme === 'light'

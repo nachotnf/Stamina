@@ -1,109 +1,20 @@
-import { ChevronDown, MapPin } from 'lucide-react'
-
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-black"
-    >
-      {/* Subtle radial glow */}
-      <div
-        className="absolute inset-0 opacity-20 pointer-events-none"
-        style={{
-          backgroundImage: 'radial-gradient(ellipse 70% 50% at 50% 60%, rgba(232,101,26,0.18) 0%, transparent 70%)',
-        }}
-      />
-
-      {/* Content */}
-      <div className="relative z-10 text-center px-4 sm:px-6 max-w-5xl mx-auto pt-24 pb-28">
-        {/* Pre-tag */}
-        <div className="inline-flex items-center gap-3 mb-8 animate-fade-in">
-          <span className="h-px w-6 bg-gold/50" />
-          <span className="section-tag">Santa Cruz de Tenerife</span>
-          <span className="h-px w-6 bg-gold/50" />
+    <section id="hero" className="bg-black pt-28 pb-12 md:pt-36 md:pb-20" style={{backgroundImage:'radial-gradient(ellipse at 85% 50%, #e8651a14, transparent 65%)'}}>
+      <div className="max-w-5xl mx-auto px-5 grid md:grid-cols-[3fr_2fr] items-center gap-8">
+        <div>
+          <p className="section-tag">Santa Cruz de Tenerife</p>
+          <h1 className="font-display uppercase text-4xl sm:text-5xl lg:text-6xl tracking-wide mt-4">
+            Entrenamiento personal<br /><span className="gold-gradient-text">en grupos de hasta 4</span>
+          </h1>
+          <p className="text-white/70 mt-4 max-w-md">Entrena fuerza y movilidad con un entrenador que adapta cada sesión a tu nivel y sigue tu progreso.</p>
+          <div className="flex flex-wrap gap-5 items-center mt-6">
+            <a className="btn-primary" href="#planes">Ver tarifas</a>
+            <a className="text-sm underline underline-offset-4" href="#contacto">Contactar</a>
+          </div>
         </div>
-
-        {/* Main logo */}
-        <h1 className="animate-fade-in mb-3" style={{ animationDelay: '0.1s' }}>
-          <span className="sr-only">STAMINA Centro de Entrenamiento</span>
-          <img
-            src="/logo-principal.jpg"
-            alt=""
-            aria-hidden="true"
-            className="w-full max-w-[430px] sm:max-w-[560px] mx-auto object-contain"
-            style={{ filter: 'invert(1) contrast(1.08)' }}
-          />
-        </h1>
-
-        {/* Subheadline */}
-        <div className="animate-fade-up mt-10 mb-4" style={{ animationDelay: '0.2s', opacity: 0 }}>
-          <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl tracking-wider uppercase leading-tight text-white">
-            Entrenamiento personal
-            <br />
-            <span className="gold-gradient-text">en grupos reducidos</span>
-          </h2>
-        </div>
-
-        {/* Subtitle */}
-        <p
-          className="text-white/40 text-base sm:text-lg font-light leading-relaxed mb-8 animate-fade-up"
-          style={{ animationDelay: '0.3s', opacity: 0 }}
-        >
-          Máximo 4 personas. Atención personalizada. Resultados reales.
-        </p>
-
-        {/* Location badge */}
-        <div className="animate-fade-up mb-10" style={{ animationDelay: '0.38s', opacity: 0 }}>
-          <a
-            href="#ubicacion"
-            className="inline-flex items-center gap-2.5 bg-gold/10 border border-gold/30 rounded-full px-6 py-3 hover:bg-gold/15 hover:border-gold/50 transition-all duration-300 group"
-          >
-            <MapPin size={14} className="text-gold flex-shrink-0" />
-            <span className="font-display text-base tracking-[0.15em] text-white/90 uppercase">
-              Rambla de Santa Cruz, 34
-            </span>
-            <span className="text-white/25 text-xs">·</span>
-            <span className="text-white/45 text-sm tracking-wide">Santa Cruz de Tenerife</span>
-          </a>
-        </div>
-
-        {/* CTAs */}
-        <div
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up"
-          style={{ animationDelay: '0.4s', opacity: 0 }}
-        >
-          <a href="#contacto" className="btn-primary text-base w-full sm:w-auto">
-            Quiero información
-          </a>
-          <a href="#planes" className="btn-secondary text-base w-full sm:w-auto">
-            Ver planes
-          </a>
-        </div>
-
-        {/* Tags */}
-        <div
-          className="flex flex-wrap justify-center gap-2 mt-12 animate-fade-up"
-          style={{ animationDelay: '0.5s', opacity: 0 }}
-        >
-          {['Fuerza', 'Funcional', 'Progresión', 'Resultados'].map((tag) => (
-            <span
-              key={tag}
-              className="text-white/25 text-xs tracking-[0.25em] uppercase px-4 py-1.5 rounded-full border border-white/10"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
+        <img className="hidden md:block w-full invert" alt="STAMINA" src="/logo-principal.jpg" />
       </div>
-
-      {/* Scroll indicator */}
-      <a
-        href="#problema"
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/20 hover:text-gold transition-colors group"
-      >
-        <span className="text-[10px] tracking-[0.3em] uppercase">Descubre más</span>
-        <ChevronDown size={16} className="animate-bounce" />
-      </a>
     </section>
   )
 }

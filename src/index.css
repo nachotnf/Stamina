@@ -194,3 +194,4 @@
     text-wrap: balance;
   }
 }
+main [id] { scroll-margin-top: 76px; }
