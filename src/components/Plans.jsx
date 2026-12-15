@@ -3,65 +3,70 @@ import { Check, Star } from 'lucide-react'
 
 const plans = [
   {
-    name: 'STAMINA BASE',
-    tag: 'Para empezar',
-    price: '65',
-    originalPrice: '90',
-    days: '1 día / semana',
-    featured: false,
-    features: [
-      'Introducción a la fuerza',
-      'Mejora de movilidad y técnica',
-      'Grupos de máximo 5 personas',
-      'Supervisión completa del entrenador',
-      'Ideal para principiantes',
-    ],
+    "name": "STAMINA BASE",
+    "tag": "Entrenamiento personal",
+    "price": "85",
+    "days": "1 día / semana · 4 sesiones",
+    "featured": false,
+    "features": [
+      "Fuerza y técnica adaptadas a tu nivel",
+      "Mejora de movilidad",
+      "Entrenamiento supervisado en grupos reducidos",
+      "Seguimiento personalizado"
+    ]
   },
   {
-    name: 'STAMINA',
-    tag: 'Más recomendado',
-    price: '119',
-    originalPrice: '144',
-    days: '2 días / semana',
-    featured: true,
-    features: [
-      'Fuerza estructurada',
-      'Progresión semana a semana',
-      'Grupos de máximo 5 personas',
-      'Programa personalizado',
-      'Seguimiento de cargas y técnica',
-    ],
+    "name": "STAMINA",
+    "tag": "Entrenamiento personal",
+    "price": "139",
+    "days": "2 días / semana · 8 sesiones",
+    "featured": true,
+    "features": [
+      "Fuerza estructurada",
+      "Programa personalizado",
+      "Progresión semana a semana",
+      "Seguimiento de cargas y técnica"
+    ]
   },
   {
-    name: 'STAMINA+',
-    tag: 'Más intensidad',
-    price: '159',
-    originalPrice: '184',
-    days: '2 fuerza + 1 funcional',
-    featured: false,
-    features: [
-      '2 días de fuerza estructurada',
-      '1 sesión funcional los viernes',
-      'Mayor gasto calórico',
-      'Mejora de resistencia',
-      'Grupos de máximo 5 personas',
-    ],
+    "name": "STAMINA+",
+    "tag": "Personal + funcional",
+    "price": "179",
+    "days": "2 fuerza + 1 funcional / semana",
+    "featured": false,
+    "features": [
+      "8 sesiones de fuerza por periodo",
+      "4 sesiones funcionales por periodo",
+      "Trabajo de fuerza y resistencia",
+      "Entrenamiento supervisado"
+    ]
   },
   {
-    name: 'STAMINA PRO',
-    tag: 'Máximo rendimiento',
-    price: '239',
-    originalPrice: '264',
-    days: '4 fuerza + 1 funcional',
-    featured: false,
-    features: [
-      '4 días de fuerza de alta intensidad',
-      '1 sesión funcional los viernes',
-      'Seguimiento continuo y diario',
-      'Máximo rendimiento',
-      'Plazas muy limitadas',
-    ],
+    "name": "FUNCIONAL",
+    "tag": "Entrenamiento funcional",
+    "price": "89",
+    "days": "2 días / semana · 8 sesiones",
+    "featured": false,
+    "features": [
+      "Trabajo de fuerza y resistencia",
+      "Movimientos funcionales",
+      "Entrenamiento en grupos reducidos",
+      "Ejercicios adaptados a tu nivel"
+    ]
   },
+  {
+    "name": "FUNCIONAL+",
+    "tag": "Entrenamiento funcional",
+    "price": "109",
+    "days": "3 días / semana · 12 sesiones",
+    "featured": false,
+    "features": [
+      "Trabajo de fuerza y resistencia",
+      "Mayor frecuencia de entrenamiento",
+      "Entrenamiento en grupos reducidos",
+      "Ejercicios adaptados a tu nivel"
+    ]
+  }
 ]
 
 export default function Plans() {
@@ -82,16 +87,16 @@ export default function Plans() {
           </h2>
           <p className="text-white/50 mt-5 max-w-lg mx-auto text-base leading-relaxed">
             Planes flexibles diseñados para adaptarse a tu ritmo de vida y tus objetivos.
-            Sin permanencia. Sin letra pequeña.
+            Sin permanencia. Consulta las condiciones de contratación.
           </p>
           <div className="inline-flex items-center gap-2 mt-6 border border-gold/30 bg-gold/5 px-5 py-2.5 rounded-full">
             <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse flex-shrink-0" />
-            <span className="text-gold text-sm tracking-wider">Precios especiales de apertura · Hasta el 19 de junio</span>
+            <span className="text-gold text-sm tracking-wider">Tarifas 2027 · Nuevas altas</span>
           </div>
         </div>
 
         {/* Cards grid */}
-        <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5 gap-5">
           {plans.map((plan, i) => (
             <div
               key={plan.name}
@@ -133,12 +138,6 @@ export default function Plans() {
                 </h3>
                 <p className="text-white/35 text-xs tracking-wide mt-1">{plan.days}</p>
                 <div className="mt-4">
-                  <div className="flex items-center gap-2 mb-1">
-                    <span className="text-white/35 text-sm line-through">{plan.originalPrice}€</span>
-                    <span className="text-[10px] tracking-wider uppercase bg-gold/15 text-gold border border-gold/30 px-2 py-0.5 rounded-full">
-                      Precio apertura
-                    </span>
-                  </div>
                   <div className="flex items-end gap-1">
                     <span
                       className={`font-display text-5xl leading-none ${
@@ -147,7 +146,7 @@ export default function Plans() {
                     >
                       {plan.price}€
                     </span>
-                    <span className="text-white/35 text-xs mb-1.5">/mes</span>
+                    <span className="text-white/35 text-xs mb-1.5">/ 28 días</span>
                   </div>
                 </div>
               </div>
@@ -187,7 +186,7 @@ export default function Plans() {
 
         {/* Disclaimer */}
         <p className="text-center text-white/25 text-xs mt-8 tracking-wide">
-          * Precios especiales de pretemporada sujetos a disponibilidad. Plazas limitadas por grupo.
+          Tarifas 2027 para nuevas altas. Precios finales por cuatro semanas (28 días); 13 periodos por cada 52 semanas de contratación continuada. Consulta las condiciones vigentes antes de contratar. Plazas limitadas.
         </p>
       </div>
     </section>
