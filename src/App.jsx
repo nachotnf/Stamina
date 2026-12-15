@@ -15,7 +15,6 @@ import Footer from './components/Footer'
 
 const topics = [
   ['Método y seguimiento', Method],
-  ['Tu entrenador', Trainer],
   ['Valoración inicial', InitialAssessment],
   ['Instalaciones', Facilities],
   ['¿Para quién es?', ForWho],
@@ -48,6 +47,7 @@ export default function App() {
       <main>
         <Hero />
         <Plans />
+        <Trainer />
         <section id="centro" className="max-w-5xl mx-auto px-5 py-10 md:py-14">
           <div className="grid md:grid-cols-2 gap-8">
             <div id="ubicacion">
