@@ -7,7 +7,7 @@
 
     <!-- SEO primario -->
     <title>Entrenador Personal Santa Cruz de Tenerife | STAMINA</title>
-    <meta name="description" content="Centro de entrenamiento personal en Santa Cruz de Tenerife. Grupos de máximo 4 personas, seguimiento individualizado y método estructurado. ¡Primera sesión gratis!" />
+    <meta name="description" content="Centro de entrenamiento personal en Santa Cruz de Tenerife. Grupos de máximo 4 personas, seguimiento individualizado y método estructurado. Consulta disponibilidad y reserva tu sesión de prueba de pago." />
     <meta name="keywords" content="entrenamiento personal Santa Cruz de Tenerife, entrenador personal Tenerife, gimnasio boutique Santa Cruz, grupos reducidos fitness Tenerife, entrenamiento fuerza Tenerife, STAMINA Training Center, Rambla Santa Cruz" />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Nacho Fernández — STAMINA Centro de Entrenamiento" />
@@ -28,7 +28,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Entrenador Personal Santa Cruz de Tenerife | STAMINA" />
-    <meta name="twitter:description" content="Entrenamiento personal en grupos de máximo 4 personas. Primera sesión gratis. Rambla de Santa Cruz, 34, Santa Cruz de Tenerife." />
+    <meta name="twitter:description" content="Entrenamiento personal en grupos de máximo 4 personas. Sesión de prueba de pago con reserva previa. Rambla de Santa Cruz, 34, Santa Cruz de Tenerife." />
     <meta name="twitter:image" content="https://www.staminaentrenamiento.com/logo.png" />
 
     <!-- Schema.org — Negocio local -->
@@ -149,7 +149,55 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet" />
   </head>
   <body>
+    <!-- Contenido inicial público, accesible incluso si JavaScript no está disponible. -->
+    <div id="stamina-static" style="background:#080808;color:#f5f5f5;min-height:100vh;font:16px/1.6 Arial,sans-serif">
+      <main style="max-width:900px;margin:0 auto;padding:32px 22px">
+        <h1 style="font-size:clamp(28px,5vw,44px);line-height:1.15">STAMINA Centro de Entrenamiento</h1>
+        <p>Centro de entrenamiento personal y funcional en Santa Cruz de Tenerife. Entrenamiento de fuerza estructurado, seguimiento individualizado y grupos de máximo 4 personas.</p>
+        <section>
+          <h2 style="color:#f08040">Tarifas 2027 para nuevas altas</h2>
+          <p>Precios finales en euros, con impuestos aplicables, y créditos por cada 4 semanas:</p>
+          <ul>
+            <li><strong>STAMINA BASE:</strong> 85 € · 4 créditos de entrenamiento personal.</li>
+            <li><strong>STAMINA:</strong> 139 € · 8 créditos de entrenamiento personal.</li>
+            <li><strong>STAMINA+:</strong> 179 € · 12 créditos (8 de entrenamiento personal y 4 de funcional).</li>
+            <li><strong>Funcional:</strong> 89 € · 8 créditos de entrenamiento funcional.</li>
+            <li><strong>Funcional+:</strong> 109 € · 12 créditos de entrenamiento funcional.</li>
+          </ul>
+          <p>Sesiones de prueba de pago con reserva previa. Consulta plazas y condiciones antes de contratar.</p>
+          <p><a style="color:#ff985b" href="https://wa.me/34614694322">Consultar plazas y reservar por WhatsApp</a></p>
+        </section>
+        <section>
+          <h2 style="color:#f08040">Pagos, renovación y cancelaciones</h2>
+          <p>Las membresías se abonan al inicio de cada periodo de cuatro semanas y se renuevan automáticamente salvo baja, sin permanencia. Los bonos independientes se abonan al comprar y no tienen renovación automática.</p>
+          <p>Desde el 15 de enero de 2027, todos los bonos y membresías tienen un plazo mínimo de 4 horas para cancelar o modificar una sesión conservando el crédito. Hasta entonces se mantienen las condiciones previamente acordadas. Consulta las condiciones completas, incluidas las bajas, recuperaciones, compensaciones y el derecho de desistimiento cuando proceda.</p>
+          <p><a style="color:#ff985b" href="/terminos.html">Términos y condiciones generales</a> · <a style="color:#ff985b" href="/desistimiento.html">Modelo de desistimiento</a></p>
+        </section>
+        <section>
+          <h2 style="color:#f08040">Identificación y contacto</h2>
+          <p>Titular: Ignacio Fernández Cabrera · NIF según el <a style="color:#ff985b" href="/aviso-legal.html">aviso legal</a>.<br>Rambla de Santa Cruz, 34, Bajo Centro, Santa Cruz de Tenerife, España.<br><a style="color:#ff985b" href="tel:+34614694322">+34 614 694 322</a> · <a style="color:#ff985b" href="mailto:staminaentrenamiento@icloud.com">staminaentrenamiento@icloud.com</a></p>
+        </section>
+        <footer style="border-top:1px solid #444;padding-top:16px">
+          <a style="color:#ff985b" href="/aviso-legal.html">Aviso legal</a> · <a style="color:#ff985b" href="/terminos.html">Términos y condiciones</a> · <a style="color:#ff985b" href="/privacidad.html">Política de privacidad</a> · <a style="color:#ff985b" href="/cookies.html">Política de cookies</a>
+        </footer>
+      </main>
+    </div>
     <div id="root"></div>
+    <script>
+      // El contenido inicial se retira únicamente cuando la aplicación se ha renderizado.
+      (function () {
+        var root = document.getElementById('root');
+        var initial = document.getElementById('stamina-static');
+        if (!root || !initial || !window.MutationObserver) return;
+        var observer = new MutationObserver(function () {
+          if (root.childElementCount > 0) {
+            initial.remove();
+            observer.disconnect();
+          }
+        });
+        observer.observe(root, { childList: true });
+      })();
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
